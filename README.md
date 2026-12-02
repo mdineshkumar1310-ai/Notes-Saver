@@ -1,5 +1,12 @@
 # Notes Saver
 
+
+## 🚀 Live Demo
+
+**Try the application here:** [Notes Saver](https://notes-saver-2jws.onrender.com)
+
+
+
 A lightweight, full-stack note-taking web application built with **Python, Flask, SQLite, HTML, CSS, and JavaScript**. Create, save, search, and manage personal notes through a clean, responsive interface.
 
 ## Overview
@@ -128,6 +135,7 @@ The following checks can be performed locally:
 **Dinesh Kumar**
 
 Computer Science and Engineering Student
+
 
 [GitHub Profile](https://github.com/mdineshkumar1310-ai)
 
